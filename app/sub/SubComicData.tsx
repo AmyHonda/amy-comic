@@ -1,5 +1,23 @@
 export const subComics = [
     {
+        title: '29.デート【2】',
+        updatedAt: '2026-11-30',
+        thumbnail: 'https://res.cloudinary.com/dqx46otx4/image/upload/v1796013408/00_qnhg5i.jpg',
+        pages: [
+            'https://res.cloudinary.com/dqx46otx4/image/upload/v1796013409/01_ysk6lj.jpg',
+            'https://res.cloudinary.com/dqx46otx4/image/upload/v1796013411/02_vtsmmf.jpg',
+            'https://res.cloudinary.com/dqx46otx4/image/upload/v1796013410/03_f3mfcn.jpg',
+            'https://res.cloudinary.com/dqx46otx4/image/upload/v1796013418/04_l2ihgf.jpg',
+            'https://res.cloudinary.com/dqx46otx4/image/upload/v1796013415/05_aql3dj.jpg',
+            'https://res.cloudinary.com/dqx46otx4/image/upload/v1796013442/10_s00yat.png',
+            'https://res.cloudinary.com/dqx46otx4/image/upload/v1796013412/06_kqnexx.jpg',
+            'https://res.cloudinary.com/dqx46otx4/image/upload/v1796013413/07_xae0oy.jpg',
+            'https://res.cloudinary.com/dqx46otx4/image/upload/v1796013421/08_gyvs46.jpg',
+            'https://res.cloudinary.com/dqx46otx4/image/upload/v1796013420/09_ktrhev.jpg',
+        ],
+        // isContinued: true,
+    },
+    {
         title: '28.デート【1】',
         updatedAt: '2026-10-30',
         thumbnail: 'https://res.cloudinary.com/dqx46otx4/image/upload/v1793319606/00_p9te2v.jpg',
