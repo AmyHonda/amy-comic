@@ -6,7 +6,7 @@ export const subComics = [
         pages: [
             'https://res.cloudinary.com/dqx46otx4/image/upload/v1796013409/01_ysk6lj.jpg',
             'https://res.cloudinary.com/dqx46otx4/image/upload/v1796013411/02_vtsmmf.jpg',
-            'https://res.cloudinary.com/dqx46otx4/image/upload/v1796013410/03_f3mfcn.jpg',
+            'https://res.cloudinary.com/dqx46otx4/image/upload/v1796036395/03-1_z9a5af.jpg',
             'https://res.cloudinary.com/dqx46otx4/image/upload/v1796013418/04_l2ihgf.jpg',
             'https://res.cloudinary.com/dqx46otx4/image/upload/v1796013415/05_aql3dj.jpg',
             'https://res.cloudinary.com/dqx46otx4/image/upload/v1796013442/10_s00yat.png',
