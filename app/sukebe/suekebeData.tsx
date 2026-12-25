@@ -1,13 +1,20 @@
 export const sukebeList = [
     {
-        title: '07ハッピーバレンタイン！！',
+        title: '08.メリクリ2026',
+        thumbnail: 'https://res.cloudinary.com/dqx46otx4/image/upload/v1798181079/%E3%82%B9%E3%82%B1%E3%83%992026_%E8%91%B5_%E6%A4%BF_%E8%93%AE_2%E3%81%AE%E3%82%B3%E3%83%94%E3%83%BC_z3t7ie.jpg',
+        pages: [
+            'https://res.cloudinary.com/dqx46otx4/image/upload/v1798180893/%E3%82%B9%E3%82%B1%E3%83%992026_%E8%91%B5_%E6%A4%BF_%E8%93%AE_2_rthz0a.jpg',
+        ],
+    },
+    {
+        title: '07.ハッピーバレンタイン！！',
         thumbnail: 'https://res.cloudinary.com/dqx46otx4/image/upload/v1754224777/007-00_mhno2b.jpg',
         pages: [
             'https://res.cloudinary.com/dqx46otx4/image/upload/v1754224825/007-01_e42vlz.jpg',
         ],
     },
     {
-        title: '06スケベが描きたい③',
+        title: '06.スケベが描きたい③',
         thumbnail: 'https://res.cloudinary.com/dqx46otx4/image/upload/v1754224793/006-00_wszzxi.jpg',
         pages: [
             'https://res.cloudinary.com/dqx46otx4/image/upload/v1754224830/006-01_hijull.jpg',
@@ -19,14 +26,14 @@ export const sukebeList = [
         ],
     },
     {
-        title: '05スケベが描きたい②',
+        title: '05.スケベが描きたい②',
         thumbnail: 'https://res.cloudinary.com/dqx46otx4/image/upload/v1754224859/005-00_jffpvk.jpg',
         pages: [
             'https://res.cloudinary.com/dqx46otx4/image/upload/v1754224907/005-01_fbvck3.jpg',
         ],
     },
     {
-        title: '04スケベが描きたい①',
+        title: '04.スケベが描きたい①',
         thumbnail: 'https://res.cloudinary.com/dqx46otx4/image/upload/v1754224843/004-00_ogokol.jpg',
         pages: [
             'https://res.cloudinary.com/dqx46otx4/image/upload/v1754224893/004-01_kqhyol.jpg',
@@ -39,7 +46,7 @@ export const sukebeList = [
         // ],
     },
     {
-        title: '03スケベの発作が起きました',
+        title: '03.スケベの発作が起きました',
         thumbnail: 'https://res.cloudinary.com/dqx46otx4/image/upload/v1754224817/003-00_mn8mjs.jpg',
         pages: [
             'https://res.cloudinary.com/dqx46otx4/image/upload/v1754224883/003-01_v30rpq.jpg',
@@ -56,7 +63,7 @@ export const sukebeList = [
         // ],
     },
     {
-        title: '02ハッピーバレンタイン！！',
+        title: '02.ハッピーバレンタイン！！',
         thumbnail: 'https://res.cloudinary.com/dqx46otx4/image/upload/v1754224903/002-00_xgo5ca.jpg',
         pages: [
             'https://res.cloudinary.com/dqx46otx4/image/upload/v1754224900/002-01_ea7l2y.jpg',
@@ -68,7 +75,7 @@ export const sukebeList = [
         ],
     },
     {
-        title: '01ハッピークリスマスイブ！！',
+        title: '01.ハッピークリスマスイブ！！',
         thumbnail: 'https://res.cloudinary.com/dqx46otx4/image/upload/v1754224778/001-00_rbd8rp.jpg',
         pages: [
             'https://res.cloudinary.com/dqx46otx4/image/upload/v1754224805/001-01_u3zwop.jpg',
