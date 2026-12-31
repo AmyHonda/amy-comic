@@ -10,6 +10,14 @@ export type Illustration = {
 export const illustrations: Illustration[] = [
     {
         // src: '/images/illust/025.jpg',
+        thumb: "https://res.cloudinary.com/dqx46otx4/image/upload/v1798694218/%E8%91%B5_%E6%A4%BF%E3%81%AE%E3%82%B3%E3%83%94%E3%83%BC_dnkzd4.jpg",
+        full: 'https://res.cloudinary.com/dqx46otx4/image/upload/v1798694004/%E8%91%B5_%E6%A4%BF_bh0iq6.jpg',
+        alt: '',
+        // updatedAt: 'YYYY-MM-DD',
+        comment:'',
+    },
+    {
+        // src: '/images/illust/025.jpg',
         thumb: "https://res.cloudinary.com/dqx46otx4/image/upload/v1787301674/%E3%81%BB%E3%81%AE%E3%81%BC%E3%81%AE_%E8%91%B5_%E6%A4%BF_%E3%81%AE%E3%82%B3%E3%83%94%E3%83%BC_dwgibo.jpg",
         full: 'https://res.cloudinary.com/dqx46otx4/image/upload/v1787301276/%E3%81%BB%E3%81%AE%E3%81%BC%E3%81%AE_%E8%91%B5_%E6%A4%BF_aghmz5.jpg',
         alt: '',
